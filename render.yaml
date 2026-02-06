@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: grafana-ai-agent
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: sh start.sh
